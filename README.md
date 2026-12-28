@@ -4,11 +4,11 @@ Sito per preparare l'esame di **Advanced Project Management**. È un unico file,
 
 ## Cosa contiene
 
-- **124 schede** in 13 moduli. I contenuti vengono dal libro di S. Protto (*Concetti e strumenti di Project Management*), dalle slide del corso (PM 1 – PM 11, anche le slide fatte solo di immagini), dalla dispensa “Principi di organizzazione” e dalle indicazioni del docente su cosa studiare.
+- **143 schede** in 16 moduli, con **116 grafici** ridisegnati. I contenuti vengono dal libro di S. Protto (*Concetti e strumenti di Project Management*), dalle slide del corso (PM 1 – PM 11, PM 13 e PM 14, anche le slide fatte solo di immagini), dalla dispensa “Principi di organizzazione” e dalle indicazioni del docente su cosa studiare.
 - **Conto alla rovescia** per i due appelli: **18 gennaio 2027** e **1 febbraio 2027**. Si vede nella Home e resta sempre in alto, con giorni, ore, minuti e secondi. Toccalo per passare da un appello all'altro.
 - **Piano di studio**: calcola quante schede al giorno servono per finirle **una settimana prima** dell'appello scelto.
-- **Quiz**: 223 domande prese dai questionari ufficiali. La simulazione d'esame estrae 40 domande a caso. La risposta giusta diventa **verde**, quella sbagliata **rossa**. Per ogni domanda c'è il link alla scheda da ripassare. Puoi anche fare l'allenamento per modulo e ripassare solo gli errori.
-- **Orale**: 44 domande aperte con una traccia di risposta e i link alle schede.
+- **Quiz**: 268 domande prese dai questionari ufficiali. La simulazione d'esame estrae 40 domande a caso. La risposta giusta diventa **verde**, quella sbagliata **rossa**. Per ogni domanda c'è il link alla scheda da ripassare. Puoi anche fare l'allenamento per modulo e ripassare solo gli errori.
+- **Orale**: 55 domande aperte con una traccia di risposta e i link alle schede.
 - **Argomenti**: l'elenco completo degli argomenti del corso, con la scheda dove trovi ciascuno.
 - **Info**: le fonti usate e l'errata corrige del libro.
 
@@ -29,4 +29,4 @@ I progressi (schede studiate, risultati dei quiz, errori) restano salvati solo n
 ## Note
 
 - Nel quiz le varianze dell'Earned Value seguono la convenzione delle slide (ΔC = V − S). Il libro usa i segni opposti: la scheda lo spiega.
-- Il Modulo 12 tratta qualità, progetti software, team e comunicazione. Sono temi presenti nel riepilogo del corso, ma senza slide nella cartella.
+- Le slide PM 12 (Non-qualità) non sono nella cartella del corso: il Modulo 12 si basa sul questionario ufficiale. Il Modulo 15-16 (team e comunicazione) riassume temi del riepilogo del corso che non hanno slide.
