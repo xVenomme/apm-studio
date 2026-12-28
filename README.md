@@ -4,7 +4,7 @@ Sito per preparare l'esame di **Advanced Project Management**. È un unico file,
 
 ## Cosa contiene
 
-- **143 schede** in 16 moduli, con **116 grafici** ridisegnati. I contenuti vengono dal libro di S. Protto (*Concetti e strumenti di Project Management*), dalle slide del corso (PM 1 – PM 11, PM 13 e PM 14, anche le slide fatte solo di immagini), dalla dispensa “Principi di organizzazione” e dalle indicazioni del docente su cosa studiare.
+- **144 schede** in 16 moduli, con **116 grafici** ridisegnati. I contenuti vengono dal libro di S. Protto (*Concetti e strumenti di Project Management*), dalle slide del corso (PM 1 – PM 11, PM 13 e PM 14, anche le slide fatte solo di immagini), dalla dispensa “Principi di organizzazione” e dalle indicazioni del docente su cosa studiare.
 - **Conto alla rovescia** per i due appelli: **18 gennaio 2027** e **1 febbraio 2027**. Si vede nella Home e resta sempre in alto, con giorni, ore, minuti e secondi. Toccalo per passare da un appello all'altro.
 - **Piano di studio**: calcola quante schede al giorno servono per finirle **una settimana prima** dell'appello scelto.
 - **Quiz**: 268 domande prese dai questionari ufficiali. La simulazione d'esame estrae 40 domande a caso. La risposta giusta diventa **verde**, quella sbagliata **rossa**. Per ogni domanda c'è il link alla scheda da ripassare. Puoi anche fare l'allenamento per modulo e ripassare solo gli errori.
@@ -29,4 +29,4 @@ I progressi (schede studiate, risultati dei quiz, errori) restano salvati solo n
 ## Note
 
 - Nel quiz le varianze dell'Earned Value seguono la convenzione delle slide (ΔC = V − S). Il libro usa i segni opposti: la scheda lo spiega.
-- Le slide PM 12 (Non-qualità) non sono nella cartella del corso: il Modulo 12 si basa sul questionario ufficiale. Il Modulo 15-16 (team e comunicazione) riassume temi del riepilogo del corso che non hanno slide.
+- Le slide PM 12 (Non-qualità) non sono nella cartella del corso: il Modulo 12 si basa sul questionario ufficiale. Il Modulo 15-16 (team, comunicazione e grandi progetti) riassume temi del riepilogo del corso che non hanno slide.
