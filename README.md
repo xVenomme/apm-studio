@@ -4,7 +4,7 @@ Sito per preparare l'esame di **Advanced Project Management**. Tutto il sito è 
 
 ## Cosa contiene
 
-- **144 schede** in 16 moduli, con **119 grafici** ridisegnati. I contenuti vengono dal libro di S. Protto (*Concetti e strumenti di Project Management*), dalle slide del corso (PM 1 – PM 11, PM 13 e PM 14, anche le slide fatte solo di immagini), dalla dispensa “Principi di organizzazione” e dalle indicazioni del docente su cosa studiare.
+- **144 schede** in 16 moduli, con **118 grafici** ridisegnati. I contenuti vengono dal libro di S. Protto (*Concetti e strumenti di Project Management*), dalle slide del corso (PM 1 – PM 11, PM 13 e PM 14, anche le slide fatte solo di immagini), dalla dispensa “Principi di organizzazione” e dalle indicazioni del docente su cosa studiare.
 - **Conto alla rovescia** per i due appelli: **18 gennaio 2027** e **1 febbraio 2027**. Si vede nella Home e resta sempre in alto, con giorni, ore, minuti e secondi. Toccalo per passare da un appello all'altro.
 - **Piano di studio**: calcola quante schede al giorno servono per finirle **una settimana prima** dell'appello scelto. Mostra il calendario giorno per giorno, con i giorni di riposo che scegli tu, e nella Home la lista “Cosa fare oggi”.
 - **Quiz**: 268 domande prese dai questionari ufficiali. La simulazione d'esame estrae 40 domande a caso, con le correzioni alla fine (o subito, se preferisci). La risposta giusta diventa **verde**, quella sbagliata **rossa**. Per ogni domanda c'è il link alla scheda da ripassare. Puoi anche allenarti per modulo, sulle sole schede studiate, sulle domande mai viste e sugli errori (escono dalla lista dopo 2 risposte giuste di fila). Un quiz lasciato a metà si può riprendere.
